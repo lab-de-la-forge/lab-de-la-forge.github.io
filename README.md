@@ -1,8 +1,8 @@
-# learn-forge
+# lab-de-la-forge
 
 **Des outils gratuits pour apprendre, enseigner et concevoir en informatique.**
 
-Ce dépôt contient le code du site **[learn-forge.github.io](https://learn-forge.github.io/)**.
+Ce dépôt contient le code du site **[lab-de-la-forge.github.io](https://lab-de-la-forge.github.io/)**.
 
 ## Merise Studio
 
@@ -14,7 +14,7 @@ Dessinez votre MCD et obtenez le modèle logique, le modèle physique et le scri
 - Exports PNG, SVG, PDF, Word, Excel et ZIP
 - Version portable pour Windows, utilisable hors ligne et sans compte
 
-➡️ [Découvrir Merise Studio](https://learn-forge.github.io/merise-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/merise-studio/releases/latest)
+➡️ [Découvrir Merise Studio](https://lab-de-la-forge.github.io/merise-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/merise-studio/releases/latest)
 
 ## Auteur et droits
 
