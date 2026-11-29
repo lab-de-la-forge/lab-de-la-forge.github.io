@@ -1,4 +1,4 @@
-# lab-de-la-forge
+# Le Lab de la forge
 
 **Des outils gratuits pour apprendre, enseigner et concevoir en informatique.**
 
