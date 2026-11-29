@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>NetStudio</title>
+  <defs>
+    <linearGradient id="nsbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12a08a"/><stop offset="1" stop-color="#0a7567"/></linearGradient>
+    <clipPath id="ns1"><rect x="124" y="138" width="300" height="293" rx="44"/></clipPath>
+    <clipPath id="ns2"><rect x="598" y="600" width="298" height="293" rx="44"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" rx="215" fill="url(#nsbg)"/>
+  <g fill="none" stroke="#a8ece0" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M476 272H690Q749 272 749 331V437"/><circle cx="749" cy="478" r="33"/>
+    <path d="M263 587V700Q263 763 326 763H548"/><circle cx="263" cy="552" r="33"/>
+  </g>
+  <g clip-path="url(#ns1)"><rect x="124" y="138" width="300" height="293" fill="#fff"/><rect x="124" y="138" width="300" height="72" fill="#6fdcca"/></g>
+  <g fill="none" stroke="#0d8a79" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"><path d="M178 285H356M318 247L356 285L318 323M370 365H192M230 327L192 365L230 403"/></g>
+  <g clip-path="url(#ns2)"><rect x="598" y="600" width="298" height="293" fill="#fff"/><rect x="598" y="600" width="298" height="72" fill="#6fdcca"/></g>
+  <g fill="none" stroke="#0d8a79" stroke-width="16"><rect x="636" y="708" width="222" height="60" rx="14"/><rect x="636" y="796" width="222" height="60" rx="14"/></g>
+  <g fill="#0d8a79"><circle cx="676" cy="738" r="12"/><circle cx="676" cy="826" r="12"/></g>
+  <g stroke="#0d8a79" stroke-width="14" stroke-linecap="round"><path d="M770 738H822M770 826H822"/></g>
+  <path d="M540 387L430 532L504 518L479 650L595 490L524 502Z" fill="#fff" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+</svg>
