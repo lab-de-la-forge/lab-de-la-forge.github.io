@@ -83,6 +83,14 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
 .tab[aria-selected="true"]{background:var(--bg);border-color:var(--c)}
 .tab:first-child:nth-last-child(n+4),.tab:first-child:nth-last-child(n+4)~.tab{flex:0 0 calc(50% - 6px)}
 .tab img{width:32px;height:32px}}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.panel.anim .txt>*{animation:up .5s cubic-bezier(.2,.7,.2,1) both}
+.panel.anim .txt>:nth-child(2){animation-delay:.06s}
+.panel.anim .txt>:nth-child(3){animation-delay:.12s}
+.panel.anim .txt>:nth-child(4){animation-delay:.18s}
+.panel.anim .txt>:nth-child(5){animation-delay:.24s}
+.panel.anim .frame{animation:zoom .6s .12s cubic-bezier(.2,.7,.2,1) both}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <link rel="stylesheet" href="assets/lab.css">
@@ -157,22 +165,25 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
 <script>
 (function () {
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
-  function select(tab) {
+  function select(tab, animate) {
     tabs.forEach(function (t) {
       var on = t === tab;
       t.setAttribute('aria-selected', on);
       t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      var p = document.getElementById(t.getAttribute('aria-controls'));
+      p.hidden = !on;
+      p.classList.remove('anim');
+      if (on && animate) { void p.offsetWidth; p.classList.add('anim'); }
     });
   }
   tabs.forEach(function (tab, i) {
-    tab.addEventListener('click', function () { select(tab); });
+    tab.addEventListener('click', function () { select(tab, true); });
     tab.addEventListener('keydown', function (e) {
       var j = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
       if (j === undefined) return;
       e.preventDefault();
       var next = tabs[(j + tabs.length) % tabs.length];
-      select(next);
+      select(next, true);
       next.focus();
     });
   });
