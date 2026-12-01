@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Le Lab de la forge : des outils gratuits pour apprendre et enseigner l'informatique. Découvrez Merise Studio et NetStudio.">
+<meta name="description" content="Le Lab de la forge : des outils gratuits pour apprendre et enseigner l'informatique. Découvrez Merise Studio, NetStudio et MonolithStack Studio.">
 <title>Le Lab de la forge — Des outils pour apprendre l'informatique</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
@@ -46,6 +46,7 @@ h2{font-size:clamp(28px,4vw,40px);margin:0 0 36px;text-align:center}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:28px}
 .card{--c:#3350E0;--h:#263FC0;--t:#EEF1FF;--tx:#2C42B8;--bg:#E8ECFF;display:flex;flex-direction:column;background:#fff;border:1px solid #E1E4EF;border-radius:24px;overflow:hidden}
 .card.net{--c:#0B7A6C;--h:#095F55;--t:#E2F6F2;--tx:#095F55;--bg:#DCF3EE}
+.card.mono{--c:#B8470A;--h:#94370A;--t:#FFEEE2;--tx:#94370A;--bg:#FFE9DB}
 .visual{display:block;background:var(--bg);padding:26px}
 .frame{display:block;background:#fff;border-radius:14px;overflow:hidden;border:1px solid #D9DEEA}
 .frame .bar{display:flex;gap:6px;align-items:center;height:30px;padding:0 12px;background:#F1F3F8;border-bottom:1px solid #E4E7EE}
@@ -66,7 +67,7 @@ h2{font-size:clamp(28px,4vw,40px);margin:0 0 36px;text-align:center}
 <div class="wrap">
   <nav>
     <a class="brand" href="./"><svg class="m" viewBox="0 0 200 200" aria-hidden="true"><path d="M20 94H172V114C150 117 134 127 132 142L148 161V176H58V161L74 142C73 129 58 120 42 116C31 112 23 104 20 94Z" fill="#F7F8FC"/><path d="M103 20C107 43 114 50 137 54C114 58 107 65 103 82C99 65 92 58 69 54C92 50 99 43 103 20Z" fill="#FFB627"/><path d="M57 35L36 54L57 73M149 35L170 54L149 73" fill="none" stroke="#FF6B35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg><span>le lab de la <b>forge</b></span></a>
-    <span class="lf-links"><a class="gh" href="merise-studio/">Merise Studio</a><a class="gh" href="netstudio/">NetStudio</a><a class="gh" href="https://github.com/lab-de-la-forge">GitHub</a></span>
+    <span class="lf-links"><a class="gh" href="merise-studio/">Merise Studio</a><a class="gh" href="netstudio/">NetStudio</a><a class="gh" href="monolithstack-studio/">MonolithStack Studio</a><a class="gh" href="https://github.com/lab-de-la-forge">GitHub</a></span>
   </nav>
 </div>
 
@@ -101,10 +102,19 @@ h2{font-size:clamp(28px,4vw,40px);margin:0 0 36px;text-align:center}
           <a class="btn" href="netstudio/">Découvrir NetStudio →</a>
         </div>
       </article>
+      <article class="card mono">
+        <a class="visual" href="monolithstack-studio/" tabindex="-1" aria-hidden="true"><span class="frame"><span class="bar"><i></i><i></i><i></i></span><img src="assets/apercu-monolithstack-studio.jpg" alt="" width="1200" height="750"></span></a>
+        <div class="txt">
+          <h3 class="title"><img src="monolithstack-studio/icon.svg" alt="">MonolithStack Studio</h3>
+          <p>Lancez Apache, PHP et MariaDB d’un clic, créez vos sites locaux et gérez vos bases dans une interface claire.</p>
+          <ul><li>Développement web</li><li>En local</li><li>Sans compte</li><li>Windows</li></ul>
+          <a class="btn" href="monolithstack-studio/">Découvrir MonolithStack Studio →</a>
+        </div>
+      </article>
     </div>
   </div>
 </main>
 
-<footer class="lf-foot"><div class="in"><div class="top"><div><a class="id" href="./"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M20 94H172V114C150 117 134 127 132 142L148 161V176H58V161L74 142C73 129 58 120 42 116C31 112 23 104 20 94Z" fill="#F7F8FC"/><path d="M103 20C107 43 114 50 137 54C114 58 107 65 103 82C99 65 92 58 69 54C92 50 99 43 103 20Z" fill="#FFB627"/><path d="M57 35L36 54L57 73M149 35L170 54L149 73" fill="none" stroke="#FF6B35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg><span>le lab de la <b>forge</b></span></a><p>Des outils gratuits pour apprendre, enseigner et concevoir en informatique.</p></div><ul aria-label="Liens du pied de page"><li><a href="./" aria-current="page">Accueil</a></li><li><a href="merise-studio/">Merise Studio</a></li><li><a href="netstudio/">NetStudio</a></li><li><a href="https://github.com/lab-de-la-forge">GitHub</a></li></ul></div><div class="legal">© 2026 Mickaël MURMANN. Tous droits réservés.</div></div></footer>
+<footer class="lf-foot"><div class="in"><div class="top"><div><a class="id" href="./"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M20 94H172V114C150 117 134 127 132 142L148 161V176H58V161L74 142C73 129 58 120 42 116C31 112 23 104 20 94Z" fill="#F7F8FC"/><path d="M103 20C107 43 114 50 137 54C114 58 107 65 103 82C99 65 92 58 69 54C92 50 99 43 103 20Z" fill="#FFB627"/><path d="M57 35L36 54L57 73M149 35L170 54L149 73" fill="none" stroke="#FF6B35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg><span>le lab de la <b>forge</b></span></a><p>Des outils gratuits pour apprendre, enseigner et concevoir en informatique.</p></div><ul aria-label="Liens du pied de page"><li><a href="./" aria-current="page">Accueil</a></li><li><a href="merise-studio/">Merise Studio</a></li><li><a href="netstudio/">NetStudio</a></li><li><a href="monolithstack-studio/">MonolithStack Studio</a></li><li><a href="https://github.com/lab-de-la-forge">GitHub</a></li></ul></div><div class="legal">© 2026 Mickaël MURMANN. Tous droits réservés.</div></div></footer>
 </body>
 </html>
