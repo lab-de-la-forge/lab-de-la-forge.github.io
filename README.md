@@ -29,6 +29,19 @@ Maquettez un réseau et configurez-le, en ligne de commande ou à la souris.
 
 ➡️ [Découvrir NetStudio](https://lab-de-la-forge.github.io/netstudio/) · [Télécharger la dernière version](https://github.com/mikeheul/netstudio/releases/latest)
 
+## MonolithStack Studio
+
+Un serveur local Apache, PHP et MariaDB, avec une interface claire.
+
+- Apache, PHP 8.3, MariaDB 11.4 et phpMyAdmin
+- Sites locaux en `.localhost`
+- Gestionnaire de bases intégré : tables, relations, listes sur les clés étrangères
+- Éditeur SQL avec autocomplétion
+- Import, export et sauvegarde
+- Pour Windows 64 bits
+
+➡️ [Découvrir MonolithStack Studio](https://lab-de-la-forge.github.io/monolithstack-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/monolithstack-studio/releases/latest)
+
 ## Auteur et droits
 
 © 2026 Mickaël MURMANN. Tous droits réservés sur le contenu de ce site.
