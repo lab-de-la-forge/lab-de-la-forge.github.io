@@ -42,6 +42,19 @@ Un serveur local Apache, PHP et MariaDB, avec une interface claire.
 
 ➡️ [Découvrir MonolithStack Studio](https://lab-de-la-forge.github.io/monolithstack-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/monolithstack-studio/releases/latest)
 
+## AlgoLab Studio
+
+Un atelier d'algorithmique en français : on écrit, on lance, on observe.
+
+- Pseudo-code en français, avec coloration et messages d'erreur clairs
+- Exécution pas à pas, points d'arrêt, variables visibles
+- Organigramme et diagramme de classes générés depuis l'algorithme
+- Cours, exemples, TP corrigés et création de TP
+- Quatre thèmes et taille du texte réglable pour la vidéoprojection
+- Version portable pour Windows 64 bits
+
+➡️ [Découvrir AlgoLab Studio](https://lab-de-la-forge.github.io/algolab-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/algolab-studio/releases/latest)
+
 ## Auteur et droits
 
 © 2026 Mickaël MURMANN. Tous droits réservés sur le contenu de ce site.
