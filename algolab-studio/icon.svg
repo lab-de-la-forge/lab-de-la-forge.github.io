@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="AlgoLab Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2480"/>
+      <stop offset="1" stop-color="#6e62f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- liaisons -->
+  <g fill="none" stroke="#f3f1ff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M212 138 H352 Q375 138 375 161 V226"/>
+    <path d="M130 288 V356 Q130 380 154 380 H300"/>
+  </g>
+  <circle cx="375" cy="240" r="15" fill="#3b35a8" stroke="#f3f1ff" stroke-width="9"/>
+  <circle cx="130" cy="273" r="15" fill="#3b35a8" stroke="#f3f1ff" stroke-width="9"/>
+  <!-- carte haut gauche : le code -->
+  <rect x="62" y="68" width="150" height="146" rx="18" fill="#faf8ff"/>
+  <path d="M62 86a18 18 0 0 1 18-18h114a18 18 0 0 1 18 18v20H62z" fill="#cfc9fb"/>
+  <rect x="80" y="124" width="62" height="11" rx="5.5" fill="#b9b3e8"/>
+  <rect x="76" y="146" width="122" height="24" rx="12" fill="#ff7a59"/>
+  <polygon points="90,152 90,164 101,158" fill="#1f1b4d"/>
+  <rect x="80" y="182" width="86" height="11" rx="5.5" fill="#b9b3e8"/>
+  <!-- carte bas droite : la console -->
+  <rect x="300" y="302" width="150" height="148" rx="18" fill="#faf8ff"/>
+  <path d="M300 320a18 18 0 0 1 18-18h114a18 18 0 0 1 18 18v20H300z" fill="#cfc9fb"/>
+  <path d="M322 366l20 15-20 15" fill="none" stroke="#2f2a8f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="354" y="392" width="40" height="10" rx="5" fill="#ff7a59"/>
+  <rect x="322" y="420" width="104" height="11" rx="5.5" fill="#b9b3e8"/>
+  <!-- éclair -->
+  <path d="M278 186 L216 270 H250 L234 332 L298 242 H262 Z" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+</svg>

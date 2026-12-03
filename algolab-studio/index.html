@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Écrivez du pseudo-code en français, exécutez-le pas à pas et observez le programme ligne par ligne. Gratuit, hors ligne, pour Windows.">
+<title>AlgoLab Studio — Atelier d’algorithmique en français</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Le Lab de la forge">
+<meta property="og:url" content="https://lab-de-la-forge.github.io/algolab-studio/">
+<meta property="og:title" content="AlgoLab Studio — Atelier d’algorithmique en français">
+<meta property="og:description" content="Écrivez du pseudo-code en français, exécutez-le pas à pas et observez le programme ligne par ligne. Gratuit, hors ligne, pour Windows.">
+<meta property="og:image" content="https://lab-de-la-forge.github.io/algolab-studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="AlgoLab Studio — Atelier d’algorithmique en français">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icon.svg"><style>
+:root{--ink:#0f1424;--muted:#5a6174;--line:#e4e7ee;--bg:#f6f5ff;--acc:#3b35a8;--acc2:#2a2480;--or:#ff7a59;--dark:#141A2E}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:inherit}.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:18px}.brand img{width:32px;height:32px}
+nav .sp{flex:1}nav a.l{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500}nav a.l:hover{color:var(--ink)}
+.btn{font-family:Inter,"Segoe UI",system-ui,sans-serif;display:inline-flex;align-items:center;gap:9px;border-radius:12px;padding:14px 26px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--line);background:#fff;transition:.15s}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 10px 26px rgba(59,53,168,.35)}.btn.p:hover{background:var(--acc2);transform:translateY(-1px)}
+.btn.s{padding:9px 16px;font-size:14px;box-shadow:none}
+.hero{padding:84px 0 20px;text-align:center;background:radial-gradient(1000px 420px at 50% -100px,#e6e3ff,transparent)}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13.5px;font-weight:600;color:var(--acc2);margin-bottom:22px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.hero h1{font-size:clamp(38px,6.2vw,70px);line-height:1.04;margin:0 auto 22px;max-width:13em;letter-spacing:-2px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--or));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:38em;margin:0 auto 32px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.micro{margin-top:16px;color:var(--muted);font-size:14px}
+.shot{margin:52px auto 0;max-width:1040px;border-radius:16px;border:1px solid var(--line);box-shadow:0 40px 90px -25px rgba(42,36,128,.4);overflow:hidden;background:#fff}
+.shot .bar{height:36px;background:#f1f3f8;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 14px}
+.shot .bar i{width:11px;height:11px;border-radius:50%;background:#d5d9e4}.shot img{display:block;width:100%;height:auto}
+.trust{padding:34px 0;border-bottom:1px solid var(--line)}
+.trust .wrap{display:flex;flex-wrap:wrap;gap:14px 38px;justify-content:center;color:var(--muted);font-weight:600;font-size:15px}
+section{padding:92px 0}section.alt{background:var(--bg)}
+.eyebrow{color:var(--acc);font-weight:800;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(28px,4vw,44px);letter-spacing:-1.1px;line-height:1.12;margin:0 0 14px}
+.c{text-align:center}.sub{color:var(--muted);font-size:18px;max-width:38em}.c .sub{margin:0 auto 46px}.c h2:last-child{margin-bottom:46px}
+.pb{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pb>div{border-radius:18px;padding:30px;border:1px solid var(--line)}
+.pb .bad{background:#fff6f4;border-color:#ffd9d1}.pb .good{background:#f3f2ff;border-color:#d4d0fb}
+.pb h3{margin:0 0 12px;font-size:19px}.pb ul{margin:0;padding:0;list-style:none}.pb li{padding:7px 0 7px 28px;position:relative;color:#3a4156}
+.bad li:before{content:"✕";position:absolute;left:0;color:#e0533c;font-weight:800}.good li:before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:800}
+.feat{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center;margin-top:70px}
+.feat.rev{grid-template-columns:1.15fr 1fr}.feat.rev .tx{order:2}
+.feat h3{font-size:30px;letter-spacing:-.7px;margin:0 0 12px;line-height:1.15}.feat p{color:var(--muted);font-size:17px;margin:0 0 14px}
+.feat ul{padding:0;margin:0;list-style:none}.feat li{padding:5px 0 5px 28px;position:relative;color:#3a4156}.feat li:before{content:"→";position:absolute;left:0;color:var(--acc);font-weight:800}
+.feat .shot{margin:0;box-shadow:0 26px 60px -22px rgba(42,36,128,.35)}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.who .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.who .ic{width:48px;height:48px;border-radius:13px;background:#ebe9ff;color:var(--acc);display:grid;place-items:center;margin-bottom:14px}.who h3{margin:0 0 6px;font-size:19px}.who p{margin:0;color:var(--muted);font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.steps .st{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.steps .n{width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.steps h3{margin:0 0 6px;font-size:19px}.steps p{margin:0;color:var(--muted);font-size:15.5px}
+.final{background:var(--dark);color:#fff;text-align:center;padding:96px 0}
+.final h2{color:#fff;font-size:clamp(30px,4.6vw,52px)}.final p{color:#aeb6d4;font-size:19px;margin:0 auto 30px;max-width:34em}
+.final .btn.p{box-shadow:0 12px 40px rgba(59,53,168,.55)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:10px auto;max-width:780px}
+summary{cursor:pointer;font-weight:700}details p{color:var(--muted);margin:10px 0 0}
+@media(max-width:860px){.pb,.feat,.feat.rev,.steps{grid-template-columns:1fr}.feat.rev .tx{order:0}nav a.l{display:none}}
+
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:900px;margin:46px auto 0;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px;display:flex;flex-direction:column}
+.plan.pro{border:2px solid var(--acc);box-shadow:0 24px 60px -24px rgba(59,53,168,.5);position:relative}
+.plan .badge{position:absolute;top:-13px;right:24px;background:var(--acc);color:#fff;font-size:12.5px;font-weight:800;padding:4px 12px;border-radius:99px;letter-spacing:.3px}
+.plan h3{margin:0;font-size:22px}.plan .for{color:var(--muted);font-size:15px;margin:4px 0 14px}
+.plan .amt{font-size:44px;font-weight:800;letter-spacing:-1.5px;line-height:1.1}.plan .amt small{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0}
+.plan ul{list-style:none;padding:0;margin:20px 0 26px;flex:1}
+.plan li{padding:6px 0 6px 28px;position:relative;color:#3a4156;font-size:15.5px}
+.plan li:before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:800}
+.plan li.inc{color:var(--muted);font-weight:600;padding-left:0}.plan li.inc:before{content:""}
+.plan .btn{justify-content:center}
+.cmp{max-width:900px;margin:34px auto 0;font-size:14.5px;color:var(--muted);text-align:center}
+@media(max-width:860px){.plans{grid-template-columns:1fr}}
+.trust .tr{display:inline-flex;align-items:center;gap:8px}.trust .tr svg{color:var(--acc)}
+.shot.ban{border:0;background:none;max-width:1100px}.shot.ban img{border-radius:16px}
+.kb{display:inline-block;font:600 12.5px ui-monospace,Consolas,monospace;background:#f1f3f8;border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 7px;color:var(--ink)}
+</style><link rel="stylesheet" href="../assets/lab.css"></head>
+<body>
+<nav><div class="wrap"><a class="brand" href="#"><img src="icon.svg" alt="">AlgoLab Studio</a><span class="sp"></span>
+<a class="l" href="#pourquoi">Pourquoi</a><a class="l" href="#fonctions">Fonctionnalités</a><a class="l" href="#pour-qui">Pour qui</a><a class="l" href="#faq">FAQ</a>
+<a class="btn p s" href="#telecharger">Télécharger</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<span class="pill">Gratuit · Hors ligne · Sans compte</span>
+<h1>Écrivez. Lancez. <em>Observez.</em></h1>
+<p class="lead">Un atelier d’algorithmique en français : on écrit un algorithme en pseudo-code, on l’exécute pas à pas et on regarde le programme se dérouler, ligne par ligne.</p>
+<div class="cta"><a class="btn p" href="#telecharger">⬇ Télécharger gratuitement</a><a class="btn" href="#fonctions">Voir les fonctionnalités</a></div>
+<div class="micro">Windows 64 bits · exécutable portable, sans installation</div>
+<div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="images/atelier.jpg" alt="L’atelier d’AlgoLab Studio : le programme à gauche, la console, l’explication et les variables à droite" width="1440" height="860"></div>
+</div></header>
+
+<div class="trust"><div class="wrap"><span class="tr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg> 100 % gratuit</span><span class="tr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg> Vos programmes restent chez vous</span><span class="tr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg> Rien n’est envoyé sur Internet</span><span class="tr"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg> Pseudo-code en français</span></div></div>
+
+<section id="pourquoi"><div class="wrap">
+<div class="c"><div class="eyebrow">Le problème</div><h2>Apprendre à raisonner, pas à déchiffrer.</h2><p class="sub">Pour un premier algorithme, la syntaxe d’un langage et ses messages d’erreur détournent de l’essentiel. Un atelier dédié permet de se concentrer sur la logique.</p></div>
+<div class="pb"><div class="bad"><h3>Sans outil adapté</h3><ul><li>Une syntaxe de langage réel à apprendre en même temps</li><li>Des messages d’erreur difficiles à comprendre</li><li>Un programme dont on ne voit pas l’évolution</li><li>Des logiciels à installer et à configurer</li></ul></div>
+<div class="good"><h3>Avec AlgoLab Studio</h3><ul><li>Un pseudo-code en français</li><li>Des erreurs expliquées clairement, en français</li><li>Une exécution pas à pas avec les variables visibles</li><li>Un exécutable portable, sans installation</li></ul></div></div>
+</div></section>
+
+<section class="alt" id="fonctions"><div class="wrap">
+<div class="c"><div class="eyebrow">Fonctionnalités</div><h2>De la première ligne à la vidéoprojection.</h2><p class="sub">Tout ce qu’il faut pour apprendre, enseigner et comparer, dans une seule application.</p></div>
+<div class="feat"><div class="tx"><h3>Regardez le programme se dérouler.</h3><p>Chaque instruction s’exécute une à une, et une phrase en français explique ce qu’elle vient de faire.</p><ul><li>Variables et tableaux visibles à chaque pas</li><li>Points d’arrêt d’un clic dans la marge</li><li>Vitesse d’animation réglable</li><li>Pile d’appels pour les sous-programmes</li></ul></div><div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="images/pas-a-pas.jpg" alt="Exécution pas à pas d’un tri à bulles, avec l’explication et les variables" width="1440" height="860" loading="lazy"></div></div>
+<div class="feat rev"><div class="tx"><h3>Voyez la forme de l’algorithme.</h3><p>L’organigramme se génère à partir du programme, avec les formes classiques : losange, hexagone, parallélogramme.</p><ul><li>Un clic sur une forme retrouve la ligne du programme</li><li>Zoom et ajustement automatique</li><li>Export en image SVG</li></ul></div><div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="images/organigramme.jpg" alt="Organigramme d’un algorithme avec une instruction Selon" width="1440" height="860" loading="lazy"></div></div>
+<div class="feat"><div class="tx"><h3>Des objets, avec leur diagramme.</h3><p>Classes, héritage, classes abstraites, encapsulation : le diagramme de classes se génère lui aussi.</p><ul><li>Attributs et méthodes, visibilité + # −</li><li>Héritage et classes abstraites en italique</li><li>Affichage d’une classe ou de toutes</li><li>Export en image SVG</li></ul></div><div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="images/classes.jpg" alt="Diagramme de classes : une classe abstraite Forme et ses deux classes filles" width="1440" height="860" loading="lazy"></div></div>
+<div class="feat rev"><div class="tx"><h3>Des TP qui se vérifient seuls.</h3><p>Chaque TP fournit un squelette. Le bouton « Vérifier ma solution » compare votre programme à des jeux d’essai.</p><ul><li>45 TP répartis en 7 niveaux, des séquences à l’héritage</li><li>Indice, solution proposée et retour au squelette</li><li>Création de TP par l’enseignant</li><li>Solutions masquables dans le fichier donné aux élèves</li></ul></div><div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="images/tp.jpg" alt="Un TP vérifié dans l’atelier : trois tests réussis" width="1440" height="860" loading="lazy"></div></div>
+<div class="feat"><div class="tx"><h3>Un exemple par notion.</h3><p>Ouvrez-les, exécutez-les, passez-les au pas à pas : les exemples montrent chaque notion avant le TP.</p><ul><li>27 exemples, du « Bonjour » aux classes abstraites</li><li>Voir le programme, l’ouvrir ou l’exécuter tout de suite</li><li>Entrées-sorties, boucles, tableaux, dictionnaires, objets</li></ul></div><div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="images/exemples.jpg" alt="Page des exemples commentés, classés par notion" width="1440" height="860" loading="lazy"></div></div>
+<div class="feat rev"><div class="tx"><h3>Lisible jusqu’au fond de la salle.</h3><p>Quatre thèmes et un texte que l’on agrandit : l’atelier se projette sans plisser les yeux.</p><ul><li>Clair, sombre, clair contrasté et contraste élevé</li><li>Taille du texte réglable pour l’interface et l’éditeur</li><li>Impression et export PDF avec coloration</li></ul></div><div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="images/theme-sombre.jpg" alt="AlgoLab Studio en thème sombre, avec la console d’un programme exécuté" width="1440" height="860" loading="lazy"></div></div>
+<div class="c" style="margin-top:84px"><div class="eyebrow">Et aussi</div><h2 style="font-size:clamp(26px,3.4vw,36px)">Le reste de l’atelier.</h2></div>
+<div class="who"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></div><h3>Écrire</h3><p>Pseudo-code en français, coloration syntaxique, numéros de ligne, indentation automatique et messages d’erreur clairs.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></svg></div><h3>Exécuter</h3><p>Console interactive, exécution pas à pas, points d’arrêt, variables visibles et explication de chaque instruction.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M12 7v3"/><path d="M12 10l5 4-5 4-5-4z"/></svg></div><h3>Comprendre</h3><p>Un organigramme et un diagramme de classes générés depuis l’algorithme, exportables en SVG.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></div><h3>S’entraîner</h3><p>Cours, mode d’emploi, exemples et TP corrigés. L’enseignant peut créer ses propres TP.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="13" y="4" width="8" height="16" rx="1.5"/></svg></div><h3>Comparer</h3><p>Plusieurs programmes en onglets, avec duplication et comparaison ligne à ligne de deux versions.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg></div><h3>Projeter</h3><p>Taille du texte réglable et quatre thèmes (clair, sombre, clair contrasté, contraste élevé) pour la vidéoprojection.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l4 4v14H5z"/><path d="M8 3v6h8V3M8 21v-7h8v7"/></svg></div><h3>Conserver</h3><p>Ouvrir, Enregistrer et Enregistrer sous (fichiers .alg), impression et export PDF avec coloration.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg></div><h3>Raccourcis</h3><p><span class="kb">F5</span> exécuter, <span class="kb">F10</span> pas à pas, <span class="kb">F8</span> continuer jusqu’au point d’arrêt, <span class="kb">F1</span> aide.</p></div></div>
+
+</div></section>
+
+<section id="pour-qui"><div class="wrap"><div class="c"><div class="eyebrow">Pour qui</div><h2>Pour apprendre et enseigner l’algorithmique.</h2></div>
+<div class="who"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></svg></div><h3>Étudiants</h3><p>Un premier contact avec l’algorithmique, sans la syntaxe d’un langage réel : on écrit, on lance, on observe.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8"/></svg></div><h3>Enseignants et formateurs</h3><p>Des TP à créer, des thèmes lisibles en vidéoprojection et une exécution pas à pas pour expliquer en direct.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h3>Curieux</h3><p>Pas de compte, pas d’installation : un exécutable à lancer pour s’initier à son rythme.</p></div></div></div></section>
+
+<section class="alt" id="telecharger"><div class="wrap"><div class="c"><div class="eyebrow">Démarrer</div><h2>Prêt en trois étapes.</h2></div>
+<div class="steps"><div class="st"><div class="n">1</div><h3>Télécharger</h3><p>L’exécutable portable, depuis la dernière publication.</p></div><div class="st"><div class="n">2</div><h3>Lancer</h3><p>Double-cliquez sur AlgoLabStudio-Portable : aucune installation.</p></div><div class="st"><div class="n">3</div><h3>Programmer</h3><p>Un exemple est déjà chargé : <span class="kb">F5</span> pour l’exécuter, <span class="kb">F10</span> pour le suivre pas à pas.</p></div></div>
+<div class="plans" style="grid-template-columns:1fr;max-width:560px"><div class="plan pro"><span class="badge">Gratuit</span><h3>AlgoLab Studio</h3><div class="for">Toutes les fonctionnalités · Windows 64 bits</div><div class="amt">0 €</div>
+<ul><li>Éditeur de pseudo-code français avec coloration</li><li>Exécution, pas à pas et points d’arrêt</li><li>Organigramme et diagramme de classes</li><li>Cours, exemples, TP corrigés et création de TP</li><li>Programmes en onglets et comparaison</li><li>Quatre thèmes et taille du texte réglable</li><li>Fichiers .alg, impression et export PDF</li></ul>
+<a class="btn p" href="https://github.com/mikeheul/algolab-studio/releases/latest">⬇ Télécharger la dernière version</a></div></div>
+<div class="micro" style="text-align:center;margin-top:18px">Si Windows affiche un avertissement au lancement : « Informations complémentaires », puis « Exécuter quand même ».<br><a href="https://github.com/mikeheul/algolab-studio/releases">Historique des versions</a></div></div></section>
+
+<section id="faq"><div class="wrap"><div class="c"><h2>Questions fréquentes</h2></div>
+<details><summary>Faut-il installer le logiciel ?</summary><p>Non. AlgoLab Studio est un exécutable portable pour Windows 64 bits : placez-le où vous voulez et double-cliquez dessus.</p></details><details><summary>Où sont enregistrés mes programmes ?</summary><p>Là où vous les enregistrez : ce sont des fichiers .alg qui vous appartiennent. Les onglets ouverts et les réglages sont rangés dans le dossier AlgoLabStudio-donnees, à côté de l’exécutable.</p></details><details><summary>Mon programme a disparu après un redémarrage.</summary><p>Les onglets sont conservés automatiquement, mais seul un fichier .alg enregistré est une vraie sauvegarde. Pensez à enregistrer vos programmes importants.</p></details><details><summary>Peut-il remplacer un langage de programmation ?</summary><p>Non. Le langage est un pseudo-code pédagogique. Les entrées et sorties se limitent à la console : pas de fichiers, de réseau ni d’interface graphique.</p></details><details><summary>Mon programme tourne sans s’arrêter, que faire ?</summary><p>Cliquez sur Arrêter, ou utilisez Maj+F5 ou Échap. Une boucle infinie peut ralentir l’application.</p></details><details><summary>Puis-je partager une copie du logiciel ?</summary><p>Non : indiquez simplement où le télécharger, en renvoyant vers cette page ou vers la source officielle. Les conditions figurent dans la licence du dépôt.</p></details><details><summary>Faut-il une connexion Internet ?</summary><p>Non. Aucun compte n’est nécessaire et rien n’est envoyé sur Internet.</p></details><details><summary>Sur quels systèmes ça fonctionne ?</summary><p>Windows 64 bits.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap"><h2>Votre prochain algorithme, pas à pas.</h2><p>Téléchargez AlgoLab Studio : écrivez, lancez, observez.</p><a class="btn p" href="#telecharger">⬇ Télécharger gratuitement</a></div></section>
+<footer class="lf-foot"><div class="in"><div class="top"><div><a class="id" href="../"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M20 94H172V114C150 117 134 127 132 142L148 161V176H58V161L74 142C73 129 58 120 42 116C31 112 23 104 20 94Z" fill="#F7F8FC"/><path d="M103 20C107 43 114 50 137 54C114 58 107 65 103 82C99 65 92 58 69 54C92 50 99 43 103 20Z" fill="#FFB627"/><path d="M57 35L36 54L57 73M149 35L170 54L149 73" fill="none" stroke="#FF6B35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg><span>le lab de la <b>forge</b></span></a><p>Des outils gratuits pour apprendre, enseigner et concevoir en informatique.</p></div><ul aria-label="Liens du pied de page"><li><a href="../">Accueil</a></li><li><a href="../merise-studio/">Merise Studio</a></li><li><a href="../netstudio/">NetStudio</a></li><li><a href="../monolithstack-studio/">MonolithStack Studio</a></li><li><a href="../algolab-studio/" aria-current="page">AlgoLab Studio</a></li><li><a href="https://github.com/lab-de-la-forge">GitHub</a></li></ul></div><div class="legal">© 2026 Mickaël MURMANN. Tous droits réservés.</div></div></footer>
+</body></html>
