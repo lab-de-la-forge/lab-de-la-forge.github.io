@@ -55,6 +55,19 @@ Un atelier d'algorithmique en français : on écrit, on lance, on observe.
 
 ➡️ [Découvrir AlgoLab Studio](https://lab-de-la-forge.github.io/algolab-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/algolab-studio/releases/latest)
 
+## PDF Studio
+
+Tous les outils PDF au même endroit, sans quitter votre poste : aucun fichier n'est envoyé sur Internet.
+
+- Modifier et signer : texte, coches, formes, signature ou paraphe
+- Fusionner, diviser et faire pivoter
+- Convertir en PDF (Word, Excel, images, texte) et PDF en images
+- Compresser, protéger par mot de passe, caviarder
+- Numéros de page et filigrane
+- Pour Windows 64 bits
+
+➡️ [Découvrir PDF Studio](https://lab-de-la-forge.github.io/pdf-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/pdf-studio/releases/latest)
+
 ## Auteur et droits
 
 © 2026 Mickaël MURMANN. Tous droits réservés sur le contenu de ce site.
