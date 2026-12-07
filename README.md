@@ -68,6 +68,19 @@ Tous les outils PDF au même endroit, sans quitter votre poste : aucun fichier n
 
 ➡️ [Découvrir PDF Studio](https://lab-de-la-forge.github.io/pdf-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/pdf-studio/releases/latest)
 
+## MegalithMail Studio
+
+Un faux serveur de messagerie sur votre poste : les mails de vos sites en développement sont reçus et affichés, sans rien envoyer pour de vrai.
+
+- Serveur SMTP de test sur `127.0.0.1` (port 1025 par défaut, modifiable)
+- Aperçu bureau, tablette et mobile, en-têtes, source, pièces jointes, export `.eml`
+- Contrôles en français : objet, version texte, liens, images, poids
+- Exemples pour PHP, PHPMailer, Laravel et Symfony
+- Trois dispositions, zoom et mode présentation
+- Pour Windows 64 bits
+
+➡️ [Découvrir MegalithMail Studio](https://lab-de-la-forge.github.io/megalithmail-studio/) · [Télécharger la dernière version](https://github.com/mikeheul/megalithmail-studio/releases/latest)
+
 ## Auteur et droits
 
 © 2026 Mickaël MURMANN. Tous droits réservés sur le contenu de ce site.

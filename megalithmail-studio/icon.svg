@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>MegalithMail Studio</title>
+  <defs>
+    <linearGradient id="mmrose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ee4d8a"/><stop offset="1" stop-color="#b8286a"/></linearGradient>
+    <clipPath id="mm1rose"><rect x="124" y="138" width="300" height="293" rx="44"/></clipPath>
+    <clipPath id="mm2rose"><rect x="598" y="600" width="298" height="293" rx="44"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" rx="215" fill="url(#mmrose)"/>
+  <g fill="none" stroke="#ffc4dc" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M476 272H690Q749 272 749 331V437"/><circle cx="749" cy="478" r="33"/>
+    <path d="M263 587V700Q263 763 326 763H548"/><circle cx="263" cy="552" r="33"/>
+  </g>
+  <!-- site web -->
+  <g clip-path="url(#mm1rose)"><rect x="124" y="138" width="300" height="293" fill="#fff"/><rect x="124" y="138" width="300" height="72" fill="#ffa3c8"/></g>
+  <g fill="#fff"><circle cx="164" cy="174" r="11"/><circle cx="200" cy="174" r="11"/><circle cx="236" cy="174" r="11"/></g>
+  <g stroke="#c42266" stroke-width="16" stroke-linecap="round"><path d="M158 262H390"/><path d="M158 320H330"/><path d="M158 378H280"/></g>
+  <!-- boîte de réception -->
+  <g clip-path="url(#mm2rose)"><rect x="598" y="600" width="298" height="293" fill="#fff"/><rect x="598" y="600" width="298" height="72" fill="#ffa3c8"/></g>
+  <g fill="none" stroke="#c42266" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="640" y="707" width="214" height="140" rx="16"/><path d="M652 725L747 795L842 725"/>
+  </g>
+  <!-- éclair -->
+  <path d="M540 387L430 532L504 518L479 650L595 490L524 502Z" fill="#fff" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+</svg>
