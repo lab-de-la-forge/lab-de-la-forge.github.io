@@ -62,12 +62,6 @@ h2{font-size:clamp(26px,3vw,32px);line-height:1.25;letter-spacing:-.01em;margin:
 .pdf{--c:#C21A2C;--h:#9B1120;--bg:#FFF1F2;--tx:#9B1120}
 .mega{--c:#B8286A;--h:#8F1F56;--bg:#FFF0F6;--tx:#8F1F56}
 .mono{--c:#B8470A;--h:#94370A;--bg:#FFF5EF;--tx:#94370A}
-.tabs{display:none;justify-content:center;gap:8px;margin-bottom:32px;border-bottom:1px solid #E3E6EF}
-.js .tabs{display:flex}
-.tab{display:flex;align-items:center;gap:10px;cursor:pointer;padding:12px 18px 14px;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;color:#5A6180;font:inherit;font-size:15px;font-weight:500;line-height:1.35;transition:color .15s,border-color .15s}
-.tab:hover{color:#141A2E;border-bottom-color:#C9CEDD}
-.tab[aria-selected="true"]{color:#141A2E;border-bottom-color:var(--c)}
-.tab img{width:28px;height:28px;flex:none}
 .panel{display:flex;flex-wrap:wrap;background:#fff;border:1px solid #E3E6EF;border-radius:16px;overflow:hidden;margin-bottom:20px}
 .js .panel{margin-bottom:0}
 .panel[hidden]{display:none}
@@ -88,12 +82,7 @@ h2{font-size:clamp(26px,3vw,32px);line-height:1.25;letter-spacing:-.01em;margin:
 @media(min-width:790px){.hero{flex-wrap:nowrap}.hero .intro{flex:1 1 0;min-width:0}.hero .art{flex:0 1 540px;margin:0}}
 @media(max-width:789px){.hero .art{flex-basis:100%;max-width:520px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-bottom:56px;gap:40px}.hero .intro{flex-basis:100%;align-items:center;text-align:center}.hero h1{max-width:14em}}
 @media(max-width:599px){.wrap{padding:0 18px}.brand .logo{width:136px}.hero{padding-top:32px;padding-bottom:56px;gap:32px}.tile{min-height:196px}.tile b{font-size:16px}.hero .intro{flex-basis:100%}
-main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bottom:24px}
-.tab{flex:1 1 0;min-width:0;flex-direction:column;justify-content:flex-start;gap:8px;margin:0;padding:14px 4px 12px;font-size:12.5px;text-align:center;background:#fff;border:1px solid #E3E6EF;border-radius:12px}
-.tab:hover{border-color:#C9CEDD}
-.tab[aria-selected="true"]{background:var(--bg);border-color:var(--c)}
-.tab:first-child:nth-last-child(n+4),.tab:first-child:nth-last-child(n+4)~.tab{flex:0 0 calc(50% - 6px)}
-.tab img{width:32px;height:32px}}
+main{padding:52px 0 60px}}
 @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes zoom{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
 .panel.anim .txt>*{animation:up .5s cubic-bezier(.2,.7,.2,1) both}
@@ -102,6 +91,38 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
 .panel.anim .txt>:nth-child(4){animation-delay:.18s}
 .panel.anim .txt>:nth-child(5){animation-delay:.24s}
 .panel.anim .frame{animation:zoom .6s .12s cubic-bezier(.2,.7,.2,1) both}
+.sl-ui{display:none}
+.js .slider{position:relative}
+.js .sl-view{overflow:hidden;background:#fff;border:1px solid #E3E6EF;border-radius:20px;touch-action:pan-y}
+.js .sl-track{display:flex;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .sl-track .panel{flex:0 0 100%;min-width:0;box-sizing:border-box;flex-wrap:nowrap;border:0;border-radius:0;margin:0;min-height:480px}
+.js .sl-track .panel .txt{flex:0 0 42%;box-sizing:border-box;padding:44px 48px}
+.js .sl-track .panel h3{font-size:32px}
+.js .sl-track .panel p{font-size:17px}
+.js .sl-track .visual{flex:1 1 0;padding:40px}
+.js .sl-track .frame{box-shadow:0 12px 32px rgba(20,26,46,.10)}
+.js .sl-ui{display:flex}
+.sl-arrow{width:48px;height:48px;border-radius:50%;border:1px solid #D5D9E5;background:#fff;color:#141A2E;cursor:pointer;align-items:center;justify-content:center;padding:0;flex:none;transition:border-color .15s,background .15s}
+.sl-arrow:hover{border-color:#141A2E}
+.sl-arrow svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.sl-side{position:absolute;top:240px;margin-top:-24px}
+.sl-side.prev{left:-66px}.sl-side.next{right:-66px}
+.sl-row{align-items:center;gap:14px;margin-top:24px}
+.sl-row .sl-arrow{display:none}
+.sl-segs{flex:1;display:flex;gap:10px;min-width:0}
+.seg{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:9px;background:none;border:0;padding:6px 0 0;cursor:pointer;font:inherit;text-align:left;color:#6B7190}
+.seg .bar{display:block;width:100%;height:4px;border-radius:2px;background:#D9DDEA;overflow:hidden}
+.seg .bar i{display:block;height:100%;width:0;background:var(--c)}
+.seg .nm{font-size:13.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.seg[aria-current="true"]{color:#141A2E}
+.seg[aria-current="true"] .nm{font-weight:700}
+.seg:focus-visible,.sl-arrow:focus-visible{outline:2px solid var(--c,#141A2E);outline-offset:3px;border-radius:6px}
+.sl-status{margin:12px 0 0;text-align:center;font-size:13px;color:#6B7190;min-height:18px}
+@media(max-width:1279px){.sl-side{display:none}.sl-row .sl-arrow{display:flex}}
+@media(max-width:900px){.js .sl-track .panel{flex-direction:column;min-height:0}.js .sl-track .panel .txt{flex:none;padding:24px 22px 28px}.js .sl-track .panel h3{font-size:24px}.js .sl-track .panel p{font-size:15.5px}.js .sl-track .visual{order:-1;flex:none;padding:18px 16px;border-top:0;border-bottom:1px solid #E3E6EF}}
+@media(max-width:700px){.seg .nm{display:none}.seg{padding-top:10px}.sl-segs{gap:6px}.sl-arrow{width:44px;height:44px}.sl-row{margin-top:18px}}
+.sl-count{display:none}
+@media(max-width:700px){.js .sl-count{display:block;margin:12px 0 0;font-size:13.5px;font-weight:700;color:#141A2E;text-align:center}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <link rel="stylesheet" href="assets/lab.css">
@@ -135,16 +156,10 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
 <main id="outils">
   <div class="wrap">
     <h2>Les outils</h2>
-    <!-- Pour ajouter un outil : un bouton .tab, un article .panel (mêmes identifiants) et une couleur (.nom) -->
-    <div class="tabs" role="tablist" aria-label="Choisir un outil">
-        <button type="button" class="tab merise" id="tab-merise" role="tab" aria-controls="panel-merise" aria-selected="true"><img src="merise-studio/icon.svg" alt="" width="28" height="28"><span>Merise Studio</span></button>
-        <button type="button" class="tab net" id="tab-net" role="tab" aria-controls="panel-net" aria-selected="false" tabindex="-1"><img src="netstudio/icon.svg" alt="" width="28" height="28"><span>NetStudio</span></button>
-        <button type="button" class="tab mono" id="tab-mono" role="tab" aria-controls="panel-mono" aria-selected="false" tabindex="-1"><img src="monolithstack-studio/icon.svg" alt="" width="28" height="28"><span>MonolithStack Studio</span></button>
-        <button type="button" class="tab algo" id="tab-algo" role="tab" aria-controls="panel-algo" aria-selected="false" tabindex="-1"><img src="algolab-studio/icon.svg" alt="" width="28" height="28"><span>AlgoLab Studio</span></button>
-        <button type="button" class="tab pdf" id="tab-pdf" role="tab" aria-controls="panel-pdf" aria-selected="false" tabindex="-1"><img src="pdf-studio/icon.svg" alt="" width="28" height="28"><span>PDF Studio</span></button>
-        <button type="button" class="tab mega" id="tab-mega" role="tab" aria-controls="panel-mega" aria-selected="false" tabindex="-1"><img src="megalithmail-studio/icon.svg" alt="" width="28" height="28"><span>MegalithMail Studio</span></button>
-        </div>
-      <article class="panel merise" id="panel-merise" role="tabpanel" aria-labelledby="tab-merise">
+    
+    <div class="slider" role="region" aria-roledescription="carrousel" aria-label="Les outils du Lab">
+<div class="sl-view" id="slView"><div class="sl-track" id="slTrack">
+      <article class="panel merise" id="panel-merise" role="group" aria-roledescription="diapositive" aria-label="1 sur 6 : Merise Studio">
         <div class="txt">
           <span class="cat">Bases de données</span>
           <h3>Merise Studio</h3>
@@ -154,7 +169,7 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
         </div>
         <a class="visual" href="merise-studio/" tabindex="-1" aria-hidden="true"><span class="frame"><span class="bar"><i></i><i></i><i></i></span><img src="assets/apercu-merise-studio.jpg" alt="" width="1200" height="750"></span></a>
       </article>
-      <article class="panel net" id="panel-net" role="tabpanel" aria-labelledby="tab-net">
+      <article class="panel net" id="panel-net" role="group" aria-roledescription="diapositive" aria-label="2 sur 6 : NetStudio">
         <div class="txt">
           <span class="cat">Réseaux et systèmes</span>
           <h3>NetStudio</h3>
@@ -164,7 +179,7 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
         </div>
         <a class="visual" href="netstudio/" tabindex="-1" aria-hidden="true"><span class="frame"><span class="bar"><i></i><i></i><i></i></span><img src="assets/apercu-netstudio.jpg" alt="" width="1200" height="750"></span></a>
       </article>
-      <article class="panel mono" id="panel-mono" role="tabpanel" aria-labelledby="tab-mono">
+      <article class="panel mono" id="panel-mono" role="group" aria-roledescription="diapositive" aria-label="3 sur 6 : MonolithStack Studio">
         <div class="txt">
           <span class="cat">Développement web</span>
           <h3>MonolithStack Studio</h3>
@@ -174,7 +189,7 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
         </div>
         <a class="visual" href="monolithstack-studio/" tabindex="-1" aria-hidden="true"><span class="frame"><span class="bar"><i></i><i></i><i></i></span><img src="assets/apercu-monolithstack-studio.jpg" alt="" width="1200" height="750"></span></a>
       </article>
-      <article class="panel algo" id="panel-algo" role="tabpanel" aria-labelledby="tab-algo">
+      <article class="panel algo" id="panel-algo" role="group" aria-roledescription="diapositive" aria-label="4 sur 6 : AlgoLab Studio">
         <div class="txt">
           <span class="cat">Algorithmique</span>
           <h3>AlgoLab Studio</h3>
@@ -184,7 +199,7 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
         </div>
         <a class="visual" href="algolab-studio/" tabindex="-1" aria-hidden="true"><span class="frame"><span class="bar"><i></i><i></i><i></i></span><img src="assets/apercu-algolab-studio.jpg" alt="" width="1200" height="750"></span></a>
       </article>
-      <article class="panel pdf" id="panel-pdf" role="tabpanel" aria-labelledby="tab-pdf">
+      <article class="panel pdf" id="panel-pdf" role="group" aria-roledescription="diapositive" aria-label="5 sur 6 : PDF Studio">
         <div class="txt">
           <span class="cat">Documents PDF</span>
           <h3>PDF Studio</h3>
@@ -194,7 +209,7 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
         </div>
         <a class="visual" href="pdf-studio/" tabindex="-1" aria-hidden="true"><span class="frame"><span class="bar"><i></i><i></i><i></i></span><img src="assets/apercu-pdf-studio.jpg" alt="" width="1200" height="750"></span></a>
       </article>
-      <article class="panel mega" id="panel-mega" role="tabpanel" aria-labelledby="tab-mega">
+      <article class="panel mega" id="panel-mega" role="group" aria-roledescription="diapositive" aria-label="6 sur 6 : MegalithMail Studio">
         <div class="txt">
           <span class="cat">Tests de mails</span>
           <h3>MegalithMail Studio</h3>
@@ -204,37 +219,94 @@ main{padding:52px 0 60px}.tabs{flex-wrap:wrap;gap:12px;border-bottom:0;margin-bo
         </div>
         <a class="visual" href="megalithmail-studio/" tabindex="-1" aria-hidden="true"><span class="frame"><span class="bar"><i></i><i></i><i></i></span><img src="assets/apercu-megalithmail-studio.jpg" alt="" width="1200" height="750"></span></a>
       </article>
+</div></div>
+<div class="sl-ui"><button type="button" class="sl-arrow sl-side prev" data-dir="-1" aria-label="Outil précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="sl-arrow sl-side next" data-dir="1" aria-label="Outil suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+<div class="sl-ui sl-row"><button type="button" class="sl-arrow  prev" data-dir="-1" aria-label="Outil précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><div class="sl-segs"><button type="button" class="seg merise" data-i="0" aria-label="Afficher Merise Studio"><span class="bar"><i></i></span><span class="nm">Merise Studio</span></button><button type="button" class="seg net" data-i="1" aria-label="Afficher NetStudio"><span class="bar"><i></i></span><span class="nm">NetStudio</span></button><button type="button" class="seg mono" data-i="2" aria-label="Afficher MonolithStack Studio"><span class="bar"><i></i></span><span class="nm">MonolithStack Studio</span></button><button type="button" class="seg algo" data-i="3" aria-label="Afficher AlgoLab Studio"><span class="bar"><i></i></span><span class="nm">AlgoLab Studio</span></button><button type="button" class="seg pdf" data-i="4" aria-label="Afficher PDF Studio"><span class="bar"><i></i></span><span class="nm">PDF Studio</span></button><button type="button" class="seg mega" data-i="5" aria-label="Afficher MegalithMail Studio"><span class="bar"><i></i></span><span class="nm">MegalithMail Studio</span></button></div><button type="button" class="sl-arrow  next" data-dir="1" aria-label="Outil suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+<p class="sl-count" id="slCount" aria-hidden="true"></p>
+<p class="sl-status" id="slStatus" aria-hidden="true"></p>
+</div>
   </div>
 </main>
 
 <footer class="lf-foot"><div class="in"><div class="top"><div><a class="id" href="./"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M20 94H172V114C150 117 134 127 132 142L148 161V176H58V161L74 142C73 129 58 120 42 116C31 112 23 104 20 94Z" fill="#F7F8FC"/><path d="M103 20C107 43 114 50 137 54C114 58 107 65 103 82C99 65 92 58 69 54C92 50 99 43 103 20Z" fill="#FFB627"/><path d="M57 35L36 54L57 73M149 35L170 54L149 73" fill="none" stroke="#FF6B35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg><span>le lab de la <b>forge</b></span></a><p>Des outils gratuits pour apprendre, enseigner et concevoir en informatique.</p></div><div class="cols" role="navigation" aria-label="Pied de page"><div><h2>Les outils</h2><ul class="two"><li><a href="merise-studio/"><i style="background:#3350E0"></i>Merise Studio</a></li><li><a href="netstudio/"><i style="background:#0B7A6C"></i>NetStudio</a></li><li><a href="monolithstack-studio/"><i style="background:#B8470A"></i>MonolithStack Studio</a></li><li><a href="algolab-studio/"><i style="background:#3B35A8"></i>AlgoLab Studio</a></li><li><a href="pdf-studio/"><i style="background:#C21A2C"></i>PDF Studio</a></li><li><a href="megalithmail-studio/"><i style="background:#B8286A"></i>MegalithMail Studio</a></li></ul></div><div><h2>Le Lab</h2><ul><li><a href="./" aria-current="page">Accueil</a></li><li><a href="https://github.com/lab-de-la-forge">GitHub</a></li></ul></div></div></div><div class="legal">© 2026 Mickaël MURMANN. Tous droits réservés.</div></div></footer>
 <script>
 (function () {
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
-  function select(tab, animate) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.setAttribute('aria-selected', on);
-      t.tabIndex = on ? 0 : -1;
-      var p = document.getElementById(t.getAttribute('aria-controls'));
-      p.hidden = !on;
-      p.classList.remove('anim');
-      if (on && animate) { void p.offsetWidth; p.classList.add('anim'); }
+  var root = document.querySelector('.slider');
+  var track = document.getElementById('slTrack');
+  var slides = Array.prototype.slice.call(track.children);
+  var segs = Array.prototype.slice.call(root.querySelectorAll('.seg'));
+  var count = document.getElementById('slCount');
+  var status = document.getElementById('slStatus');
+  var n = slides.length, idx = 0, elapsed = 0, DURATION = 6000, TICK = 100;
+  var hover = false, focus = false, stopped = false, hidden = false;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) stopped = true;
+  document.documentElement.classList.add('js');
+  var names = slides.map(function (s) { return s.querySelector('h3').textContent; });
+
+  function paint() {
+    segs.forEach(function (sg, i) {
+      var f = sg.querySelector('i');
+      var w = i < idx ? 100 : (i === idx ? (stopped ? 100 : elapsed / DURATION * 100) : 0);
+      f.style.width = w + '%';
+      sg.setAttribute('aria-current', i === idx ? 'true' : 'false');
     });
   }
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener('click', function () { select(tab, true); });
-    tab.addEventListener('keydown', function (e) {
-      var j = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
-      if (j === undefined) return;
-      e.preventDefault();
-      var next = tabs[(j + tabs.length) % tabs.length];
-      select(next, true);
-      next.focus();
+  function label() {
+    var t = stopped ? '' : (hover || focus ? 'En pause' : 'Défilement automatique, toutes les 6 secondes');
+    status.textContent = t;
+    count.textContent = (idx + 1) + ' / ' + n + ' · ' + names[idx];
+  }
+  function go(i) {
+    idx = (i + n) % n; elapsed = 0;
+    track.style.transform = 'translateX(-' + idx * 100 + '%)';
+    slides.forEach(function (s, k) {
+      if ('inert' in s) s.inert = k !== idx;
+      s.setAttribute('aria-hidden', k !== idx ? 'true' : 'false');
     });
+    paint(); label();
+  }
+  function stop() {
+    if (stopped) return;
+    stopped = true; track.setAttribute('aria-live', 'polite'); paint(); label();
+  }
+  root.querySelectorAll('[data-dir]').forEach(function (b) {
+    b.addEventListener('click', function () { stop(); go(idx + Number(b.getAttribute('data-dir'))); });
   });
-  document.documentElement.classList.add('js');
-  select(tabs[0]);
+  segs.forEach(function (sg) {
+    sg.addEventListener('click', function () { stop(); go(Number(sg.getAttribute('data-i'))); });
+  });
+  root.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      if (e.target.closest && e.target.closest('input,textarea,select')) return;
+      stop(); go(idx + (e.key === 'ArrowRight' ? 1 : -1));
+      e.preventDefault();
+    }
+  });
+  root.addEventListener('mouseenter', function () { hover = true; label(); });
+  root.addEventListener('mouseleave', function () { hover = false; label(); });
+  root.addEventListener('focusin', function () { focus = true; label(); });
+  root.addEventListener('focusout', function (e) { if (!root.contains(e.relatedTarget)) { focus = false; label(); } });
+  var view = document.getElementById('slView'), x0 = null;
+  view.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') x0 = e.clientX; });
+  view.addEventListener('pointerup', function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { stop(); go(idx + (dx < 0 ? 1 : -1)); }
+  });
+  view.addEventListener('pointercancel', function () { x0 = null; });
+  view.addEventListener('touchstart', stop, { passive: true });
+  document.addEventListener('visibilitychange', function () { hidden = document.hidden; });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) { hidden = !en[0].isIntersecting; }).observe(root);
+  }
+  setInterval(function () {
+    if (stopped || hover || focus || hidden) return;
+    elapsed += TICK;
+    if (elapsed >= DURATION) go(idx + 1); else paint();
+  }, TICK);
+  root.setAttribute('aria-live', 'off');
+  go(0);
 })();
 </script>
 <script>(function(){var b=document.getElementById("lfBtn"),p=document.getElementById("lfPanel");function o(v){b.setAttribute("aria-expanded",v);p.hidden=!v}b.addEventListener("click",function(e){e.stopPropagation();o(p.hidden)});document.addEventListener("click",function(e){if(!p.contains(e.target))o(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!p.hidden){o(false);b.focus()}})})();</script>
